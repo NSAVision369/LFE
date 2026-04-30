@@ -1,0 +1,46 @@
+body {
+  background: black;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+
+[type=button] {
+  background: #0af;
+  border: 0;
+  outline: 0;
+  border-radius: 8px;
+  padding: 10px;
+  font-family: sans-serif;
+  font-size: 15px;
+  transition: 0.5s;
+}
+[type=button]:active {
+  background-color: #04f;
+}
+#h1 {
+  text-align: center;
+  visibility: hidden;
+  overflow: hidden;
+  transition: 0.5s;
+}
+#ico {
+  background: transparent url("icoan.svg") no-repeat center;
+  background-size: 70%;
+}
+
+#upl {
+  background-image: url("upl.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  position: absolute;
+}
+
+#fl, #vd, #cv{
+  display: none;
+}
+
+@media (min-width: 980px) {
+  
+}
